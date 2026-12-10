@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiauAu Pet Shop | Pequenos Pets</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="marca">
+        <h1 class="logo">
+            <svg viewBox="0 0 64 64" class="patinha">
+                <g fill="#F07818">
+                    <ellipse cx="13" cy="19" rx="6" ry="9"/>
+                    <ellipse cx="27" cy="10" rx="6" ry="9"/>
+                    <ellipse cx="42" cy="13" rx="6" ry="9"/>
+                    <ellipse cx="53" cy="26" rx="6" ry="9"/>
+                    <path d="M9 43 C9 32 20 25 32 25 C44 25 55 34 55 44 C55 54 43 58 32 53 C20 59 9 54 9 43Z"/>
+                </g>
+            </svg>
+            MiauAu Pet Shop
+        </h1>
+        <p>Tudo para o bem-estar do seu melhor amigo!</p>
+    </div>
+
+    <nav class="menu">
+        <a href="index.html">Início</a>
+        <a href="caes.html">Cães</a>
+        <a href="gatos.html">Gatos</a>
+        <a href="aves.html">Aves</a>
+        <a href="pequenos-pets.html">Pequenos pets</a>
+        <a href="index.html#ofertas">Ofertas</a>
+        <a href="index.html#carrinho" class="icone-carrinho">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="contador-carrinho">0</span>
+        </a>
+    </nav>
+</header>
+
+<main class="pagina-categoria">
+    <h2>Mundo dos Pequenos Pets 🐰</h2>
+    <p>Alimentação e cuidados para os pequenos companheiros!</p>
+
+    <nav class="subcategorias">
+        <a href="#jabutis">Jabutis</a>
+        <a href="#roedores">Roedores</a>
+    </nav>
+
+    <section id="jabutis">
+        <h2>Jabutis</h2>
+        <div class="produtos-container">
+            <div class="produto">
+                <img src="imagens/racao-megazoo-jabuti.jpg" alt="Ração Megazoo para jabutis, embalagem de 280 g">
+                <h3>Ração Megazoo para Jabutis</h3>
+                <p>Alimento extrusado para jabutis. Embalagem de 280 g.</p>
+                <span class="preco">R$ 14,99</span>
+                <button class="adicionar-carrinho"
+                    data-nome="Ração Megazoo para Jabutis - 280 g"
+                    data-preco="14.99">Adicionar ao carrinho</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="roedores">
+        <h2>Roedores</h2>
+        <div class="produtos-container">
+            <div class="produto">
+                <img src="imagens/alfafa-feno-do-vale.jpg" alt="Alfafa prensada Feno do Vale, embalagem de 200 g">
+                <h3>Alfafa Prensada Feno do Vale</h3>
+                <p>Alfafa 100% natural. Embalagem de 200 g.</p>
+                <span class="preco">R$ 26,99</span>
+                <button class="adicionar-carrinho"
+                    data-nome="Alfafa Prensada Feno do Vale - 200 g"
+                    data-preco="26.99">Adicionar ao carrinho</button>
+            </div>
+
+            <div class="produto">
+                <img src="imagens/racao-pic-nic-roedores.jpg" alt="Alimento Pic Nic para coelhos e pequenos roedores, embalagem de 500 g">
+                <h3>Ração Pic Nic para Roedores</h3>
+                <p>Alimento para coelhos, mini coelhos, hamsters e outros pequenos roedores. Embalagem de 500 g.</p>
+                <span class="preco">R$ 18,99</span>
+                <button class="adicionar-carrinho"
+                    data-nome="Ração Pic Nic para Roedores - 500 g"
+                    data-preco="18.99">Adicionar ao carrinho</button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="rodape">
+    <p>© 2026 MiauAu Pet Shop - Todos os direitos reservados.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

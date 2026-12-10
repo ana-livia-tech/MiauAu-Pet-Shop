@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo dos Cães | MiauAu Pet Shop</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="marca">
+        <h1 class="logo">
+            <svg viewBox="0 0 64 64" class="patinha">
+                <g fill="#F07818">
+                    <ellipse cx="13" cy="19" rx="6" ry="9"/>
+                    <ellipse cx="27" cy="10" rx="6" ry="9"/>
+                    <ellipse cx="42" cy="13" rx="6" ry="9"/>
+                    <ellipse cx="53" cy="26" rx="6" ry="9"/>
+                    <path d="M9 43 C9 32 20 25 32 25 C44 25 55 34 55 44 C55 54 43 58 32 53 C20 59 9 54 9 43Z"/>
+                </g>
+            </svg>
+            MiauAu Pet Shop
+        </h1>
+        <p>Tudo para o bem-estar do seu melhor amigo!</p>
+    </div>
+
+    <nav class="menu">
+        <a href="index.html">Início</a>
+        <a href="caes.html">Cães</a>
+        <a href="gatos.html">Gatos</a>
+        <a href="aves.html">Aves</a>
+        <a href="pequenos-pets.html">Pequenos pets</a>
+        <a href="index.html#ofertas">Ofertas</a>
+        <a href="index.html#carrinho" class="icone-carrinho">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="contador-carrinho">0</span>
+        </a>
+    </nav>
+</header>
+
+<main class="pagina-categoria">
+
+    <h2>Mundo dos Cães 🐶</h2>
+    <p>Tudo o que seu melhor amigo precisa!</p>
+
+    <nav class="subcategorias">
+        <a href="#racoes">Rações</a>
+        <a href="#petiscos">Petiscos e ossos</a>
+        <a href="#brinquedos">Brinquedos</a>
+        <a href="#coleiras">Coleiras e guias</a>
+        <a href="#caminhas">Caminhas</a>
+        <a href="#higiene">Higiene e cuidados</a>
+    </nav>
+
+    <section id="racoes">
+        <h2>Rações</h2>
+        <div class="produtos-container">
+        <div class="produto">
+    <img src="imagens/racao-caes.png" alt="Ração Premium Cães Adultos">
+
+    <h3>Ração Premium Cães Adultos</h3>
+
+    <p>Nutrição completa e balanceada para seu cão.</p>
+
+    <span class="preco">R$ 109,90</span>
+
+    <button class="adicionar-carrinho"
+        data-nome="Ração Premium Cães Adultos"
+        data-preco="109.90">
+        Adicionar ao carrinho
+    </button>
+</div>
+        </div>
+    </section>
+
+    <section id="petiscos">
+    <h2>Petiscos e ossos</h2>
+
+    <div class="produtos-container">
+        <div class="produto">
+    <img src="imagens/petisco-happy-med.jpg"
+         alt="Happy Med Disfarça Comprimido">
+    <h3>Happy Med — Disfarça Comprimido</h3>
+    <p>Petisco moldável para facilitar a administração de comprimidos.</p>
+    <span class="preco">R$ 18,99</span>
+
+
+    <button class="adicionar-carrinho" data-nome="Happy Med — Disfarça Comprimido" data-preco="18.99">Adicionar ao carrinho</button>
+</div>
+
+    <div class="produto">
+    <img src="imagens/petisco-mini-bifinho.jpg"
+         alt="Selections Mini Bifinho">
+
+    <h3>Selections — Mini Bifinho</h3>
+
+    <p>Petisco sabor carne para cães. Embalagem de 500 g.</p>
+
+    <span class="preco">R$ 28,99</span>
+
+
+    <button class="adicionar-carrinho" data-nome="Selections — Mini Bifinho" data-preco="28.99">Adicionar ao carrinho</button>
+</div>
+
+<div class="produto">
+    <img src="imagens/petisco-premier-cookie.jpg"
+         alt="Premier Cookie para cães">
+
+    <h3>Premier Cookie</h3>
+
+    <p>Biscoito assado para cães adultos. Embalagem de 250 g.</p>
+
+    <span class="preco">R$ 16,99</span>
+
+    <button class="adicionar-carrinho" data-nome="Premier Cookie" data-preco="16.99">Adicionar ao carrinho</button>
+</div>
+
+    </div>
+</section>
+
+    <section id="brinquedos">
+        <h2>Brinquedos</h2>
+        <div class="produtos-container">
+        <div class="produto">
+        <img src="imagens/brinquedo-ursinho.jpg"
+         alt="Ursinho de pelúcia Jambo">
+
+    <h3>Ursinho de Pelúcia Jambo</h3>
+
+    <p>Pelúcia divertida para acompanhar as brincadeiras do seu cão.</p>
+
+    <span class="preco">R$ 49,99</span>
+
+    <button class="adicionar-carrinho" data-nome="Ursinho de Pelúcia Jambo" data-preco="49.99">Adicionar ao carrinho</button>
+</div>  
+
+<div class="produto">
+    <img src="imagens/brinquedo-halteres.jpg"
+         alt="Halteres de borracha para cães">
+
+    <h3>Halteres de Borracha</h3>
+
+    <p>Mordedor texturizado para momentos de diversão.</p>
+
+    <span class="preco">R$ 15,99</span>
+
+    <button class="adicionar-carrinho" data-nome="Halteres de Borracha" data-preco="15.99">Adicionar ao carrinho</button>
+</div>
+
+<div class="produto">
+    <img src="imagens/brinquedo-galinha.jpg"
+         alt="Galinha de borracha para cães">
+
+    <h3>Galinha de Borracha</h3>
+
+    <p>Brinquedo sonoro para estimular as brincadeiras.</p>
+
+    <span class="preco">R$ 32,99</span>
+
+    <button class="adicionar-carrinho" data-nome="Galinha de Borracha" data-preco="32.99">Adicionar ao carrinho</button>
+</div>
+
+    <div class="produto">
+    <img src="imagens/osso.jpg"
+         alt="Osso Suíno para Cães">
+
+    <h3>Osso Suíno para Cães</h3>
+
+    <p>Petisco mastigável para cães.</p>
+
+    <span class="preco">R$ 17,99</span>
+
+    <button class="adicionar-carrinho" data-nome="Osso Suíno para Cães" data-preco="17.99">Adicionar ao carrinho</button>
+</div>
+        </div>
+    </section>
+
+    <section id="coleiras">
+        <h2>Coleiras e guias</h2>
+        <div class="produtos-container">
+       
+<div class="produto">
+    <img src="imagens/peitoral-azul.jpg"
+         alt="Peitoral azul para cães">
+
+    <h3>Peitoral Ajustável Azul</h3>
+
+    <p>Peitoral confortável e ajustável para passeios.</p>
+
+    <div class="seletor-tamanho">
+        <p>Escolha o tamanho:</p>
+
+        <label>
+            <input type="radio" name="tamanho-peitoral" value="P">
+            P
+        </label>
+
+        <label>
+            <input type="radio" name="tamanho-peitoral" value="M">
+            M
+        </label>
+
+        <label>
+            <input type="radio" name="tamanho-peitoral" value="G">
+            G
+        </label>
+    </div>
+
+    <span class="preco">R$ 145,00</span>
+
+    <button class="adicionar-carrinho" data-nome="Peitoral Ajustável Azul" data-preco="145.00" data-seletor-tamanho="tamanho-peitoral">Adicionar ao carrinho</button>
+</div>
+
+<div class="produto">
+    <img src="imagens/guia-verde.jpg"
+         alt="Guia verde para cães">
+
+    <h3>Guia para Passeio</h3>
+
+    <p>Guia resistente para passeios com seu melhor amigo.</p>
+
+    <span class="preco">R$ 249,00</span>
+
+    <button class="adicionar-carrinho" data-nome="Guia para Passeio" data-preco="249.00">Adicionar ao carrinho</button>
+</div>
+
+<div class="produto">
+    <img src="imagens/coleira-azul.jpg"
+         alt="Coleira azul ajustável para cães">
+
+    <h3>Coleira Ajustável Azul</h3>
+
+    <p>Coleira confortável com regulagem de tamanho.</p>
+
+    <div class="seletor-tamanho">
+        <p>Escolha o tamanho:</p>
+
+        <label>
+            <input type="radio" name="tamanho-coleira" value="P">
+            P
+        </label>
+
+        <label>
+            <input type="radio" name="tamanho-coleira" value="M">
+            M
+        </label>
+
+        <label>
+            <input type="radio" name="tamanho-coleira" value="G">
+            G
+        </label>
+    </div>
+
+    <span class="preco">R$ 99,00</span>
+
+    <button class="adicionar-carrinho" data-nome="Coleira Ajustável Azul" data-preco="99.00" data-seletor-tamanho="tamanho-coleira">Adicionar ao carrinho</button>
+</div>
+ 
+        </div>
+    </section>
+
+    <section id="caminhas">
+        <h2>Caminhas</h2>
+        <div class="produtos-container">
+    
+<div class="produto">
+    <img src="imagens/caminha-colchonete.jpg"
+         alt="Colchonete Gomo Carbon">
+
+    <h3>Colchonete Gomo Carbon</h3>
+
+    <p>Colchonete confortável para o descanso do seu pet.</p>
+
+    <div class="seletor-tamanho">
+        <p>Escolha o tamanho:</p>
+
+        <label><input type="radio" name="tamanho-colchonete" value="P"> P</label>
+        <label><input type="radio" name="tamanho-colchonete" value="M"> M</label>
+        <label><input type="radio" name="tamanho-colchonete" value="G"> G</label>
+    </div>
+
+    <span class="preco">R$ 79,90</span>
+    <button class="adicionar-carrinho" data-nome="Colchonete Gomo Carbon" data-preco="79.90" data-seletor-tamanho="tamanho-colchonete">Adicionar ao carrinho</button>
+</div>
+
+<div class="produto">
+    <img src="imagens/caminha-caqui.jpg"
+         alt="Cama Spike Retangular Caqui">
+
+    <h3>Cama Spike Retangular Caqui</h3>
+
+    <p>Caminha macia com laterais acolchoadas.</p>
+
+    <div class="seletor-tamanho">
+        <p>Escolha o tamanho:</p>
+
+        <label><input type="radio" name="tamanho-caqui" value="P"> P</label>
+        <label><input type="radio" name="tamanho-caqui" value="M"> M</label>
+        <label><input type="radio" name="tamanho-caqui" value="G"> G</label>
+    </div>
+
+    <span class="preco">R$ 129,90</span>
+    <button class="adicionar-carrinho" data-nome="Cama Spike Retangular Caqui" data-preco="129.90" data-seletor-tamanho="tamanho-caqui">Adicionar ao carrinho</button>
+</div>
+
+    <div class="produto">
+    <img src="imagens/caminha-chaise.jpg"
+         alt="Cama Spike Chaise Chumbo">
+
+    <h3>Cama Spike Chaise Chumbo</h3>
+
+    <p>Caminha aconchegante com apoio lateral.</p>
+
+    <div class="seletor-tamanho">
+        <p>Escolha o tamanho:</p>
+
+        <label><input type="radio" name="tamanho-chaise" value="P"> P</label>
+        <label><input type="radio" name="tamanho-chaise" value="M"> M</label>
+        <label><input type="radio" name="tamanho-chaise" value="G"> G</label>
+    </div>
+
+    <span class="preco">R$ 159,90</span>
+    <button class="adicionar-carrinho" data-nome="Cama Spike Chaise Chumbo" data-preco="159.90" data-seletor-tamanho="tamanho-chaise">Adicionar ao carrinho</button>
+</div>
+
+  </div>
+    </section>
+
+    <section id="higiene">
+        <h2>Higiene e cuidados</h2>
+        <div class="produtos-container">
+
+          
+<div class="produto">
+    <img src="imagens/shampoo-fresh-care.jpg"
+         alt="Shampoo Fresh Care para peles sensíveis">
+
+    <h3>Shampoo Fresh Care</h3>
+
+    <p>Shampoo veterinário para peles sensíveis. Embalagem de 500 ml.</p>
+
+    <span class="preco">R$ 18,99</span>
+
+    <button class="adicionar-carrinho" data-nome="Shampoo Fresh Care" data-preco="18.99">Adicionar ao carrinho</button>
+</div>
+
+<div class="produto">
+    <img src="imagens/kit-saude-oral.jpg"
+         alt="Kit de saúde oral Virbac">
+
+    <h3>Kit de Saúde Oral Virbac</h3>
+
+    <p>Kit com pasta enzimática e escova para higiene oral de cães e gatos.</p>
+
+    <span class="preco">R$ 161,59</span>
+
+    <button class="adicionar-carrinho" data-nome="Kit de Saúde Oral Virbac" data-preco="161.59">Adicionar ao carrinho</button>
+</div>
+
+<div class="produto">
+    <img src="imagens/tapete-higienico.jpg"
+         alt="Tapete Higiênico Fresh Pads Jumbo">
+
+    <h3>Tapete Higiênico Fresh Pads</h3>
+
+    <p>Modelo Jumbo, tamanho M, pacote com 30 unidades.</p>
+
+    <span class="preco">R$ 63,99</span>
+
+    <button class="adicionar-carrinho" data-nome="Tapete Higiênico Fresh Pads" data-preco="63.99">Adicionar ao carrinho</button>
+</div>
+
+    </div>
+    </section>
+
+</main>
+
+<footer class="rodape">
+    <p>© 2026 MiauAu Pet Shop - Todos os direitos reservados.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

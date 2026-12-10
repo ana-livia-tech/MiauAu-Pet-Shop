@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiauAu Pet Shop | Gatos</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="marca">
+        <h1 class="logo">
+            <svg viewBox="0 0 64 64" class="patinha">
+                <g fill="#F07818">
+                    <ellipse cx="13" cy="19" rx="6" ry="9"/>
+                    <ellipse cx="27" cy="10" rx="6" ry="9"/>
+                    <ellipse cx="42" cy="13" rx="6" ry="9"/>
+                    <ellipse cx="53" cy="26" rx="6" ry="9"/>
+                    <path d="M9 43 C9 32 20 25 32 25 C44 25 55 34 55 44 C55 54 43 58 32 53 C20 59 9 54 9 43Z"/>
+                </g>
+            </svg>
+            MiauAu Pet Shop
+        </h1>
+        <p>Tudo para o bem-estar do seu melhor amigo!</p>
+    </div>
+    <nav class="menu">
+        <a href="index.html">Início</a>
+        <a href="caes.html">Cães</a>
+        <a href="gatos.html">Gatos</a>
+        <a href="aves.html">Aves</a>
+        <a href="pequenos-pets.html">Pequenos pets</a>
+        <a href="index.html#ofertas">Ofertas</a>
+        <a href="index.html#carrinho" class="icone-carrinho">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="contador-carrinho">0</span>
+        </a>
+    </nav>
+</header>
+
+<main class="pagina-categoria">
+    <h2>Mundo dos Gatos 🐱</h2>
+    <p>Tudo o que seu felino precisa para viver bem!</p>
+    <nav class="subcategorias">
+        <a href="#racoes">Rações</a>
+        <a href="#areias">Areias higiênicas</a>
+        <a href="#petiscos">Petiscos</a>
+    </nav>
+
+    <section id="racoes">
+        <h2>Rações</h2>
+        <div class="produtos-container">
+            <div class="produto">
+                <img src="imagens/racao-golden-special.jpg" alt="Ração Golden Special para gatos castrados, embalagem de 3 kg">
+                <h3>Ração Golden Special — Gatos Castrados</h3>
+                <p>Alimento para gatos castrados, sabor frango e carne. Embalagem de 3 kg.</p>
+                <span class="preco">R$ 66,99</span>
+                <button class="adicionar-carrinho"
+                    data-nome="Ração Golden Special Gatos Castrados - 3 kg"
+                    data-preco="66.99">Adicionar ao carrinho</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="areias">
+        <h2>Areias higiênicas</h2>
+        <div class="produtos-container">
+            <div class="produto">
+                <img src="imagens/areia-pipicat.jpg" alt="Areia higiênica Pipicat Classic">
+                <h3>Areia Higiênica Pipicat Classic</h3>
+                <p>Granulado sanitário para gatos, com grãos mais finos.</p>
+                <label for="variacao-pipicat">Escolha a embalagem:</label>
+                <select id="variacao-pipicat" class="seletor-variacao">
+                    <option value="14.99" data-variacao="4 kg">4 kg — R$ 14,99</option>
+                    <option value="38.99" data-variacao="12 kg">12 kg — R$ 38,99</option>
+                    <option value="70.19" data-variacao="20 kg">20 kg — R$ 70,19</option>
+                </select>
+                <span class="preco" id="preco-pipicat">R$ 14,99</span>
+                <button class="adicionar-carrinho" id="adicionar-pipicat"
+                    data-nome="Areia Higiênica Pipicat Classic - 4 kg"
+                    data-preco="14.99">Adicionar ao carrinho</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="petiscos">
+        <h2>Petiscos</h2>
+        <div class="produtos-container">
+            <div class="produto">
+                <img src="imagens/petisco-nugget.jpg" alt="Petisco Nugget sabor salmão para gatos adultos, embalagem de 40 g">
+                <h3>Petisco Nugget — Salmão</h3>
+                <p>Petisco crocante sabor salmão para gatos adultos. Embalagem de 40 g.</p>
+                <span class="preco">R$ 7,99</span>
+                <button class="adicionar-carrinho"
+                    data-nome="Petisco Nugget Salmão - 40 g"
+                    data-preco="7.99">Adicionar ao carrinho</button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="rodape">
+    <p>© 2026 MiauAu Pet Shop - Todos os direitos reservados.</p>
+</footer>
+
+<script>
+    const seletorPipicat = document.querySelector("#variacao-pipicat");
+    const precoPipicat = document.querySelector("#preco-pipicat");
+    const botaoPipicat = document.querySelector("#adicionar-pipicat");
+
+    seletorPipicat.addEventListener("change", function () {
+        const opcao = seletorPipicat.options[seletorPipicat.selectedIndex];
+        const preco = Number(opcao.value);
+        const variacao = opcao.dataset.variacao;
+
+        precoPipicat.textContent = "R$ " + preco.toFixed(2).replace(".", ",");
+        botaoPipicat.dataset.preco = preco.toFixed(2);
+        botaoPipicat.dataset.nome = "Areia Higiênica Pipicat Classic - " + variacao;
+    });
+</script>
+<script src="script.js"></script>
+</body>
+</html>
