@@ -72,4 +72,6 @@ Projeto desenvolvido como parte da formação em Análise e Desenvolvimento de S
 **Ana Lívia | GitHub:** [ana-livia-tech](https://github.com/ana-livia-tech)
 ##  Prévia do projeto
 
-![Página inicial do MiauAu Pet Shop](images/Site%20MiauAu.png)
+## Prévia do projeto
+
+![Página inicial do MiauAu Pet Shop](imagens/Site%20MiauAu.png)
