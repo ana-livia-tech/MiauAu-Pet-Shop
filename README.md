@@ -70,3 +70,6 @@ Este projeto possui finalidade acadêmica e demonstrativa. O checkout realiza va
 Projeto desenvolvido como parte da formação em Análise e Desenvolvimento de Sistemas, com foco na aplicação prática de conceitos de desenvolvimento Front-End.
 
 **Ana Lívia | GitHub:** [ana-livia-tech](https://github.com/ana-livia-tech)
+## 🖥️ Prévia do projeto
+
+![Página inicial do MiauAu Pet Shop](images/Site%20MiauAu.png)
